@@ -3,15 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🌱Ecoponto Urbano🌱</title>
+    <title>🌱Ecoponto Urbano</title>
     <link rel="stylesheet" href="src/css/outpost.css">
 </head>
 <body class="bg-slate-50 px-4">
 
-    <header class="bg-green-300 py-16 px-4">
-    <h1 class="max-w-4xl mx-auto text-3xl md:text-5xl font-extrabold text-center leading-tight text-white">
-        Ecoponto Urbano: Plataforma de mapeamento para descarte sustentável
-    </h1>
+<header class="bg-emerald-900 text-white shadow-md py-6 px-6 md:px-10">
+    <div class="w-full flex flex-col lg:flex-row items-center justify-between gap-8">
+
+        <!-- LADO ESQUERDO: Logo e Slogan -->
+        <div class="flex items-center gap-6 shrink-0">
+            
+            <!-- Bloco da Imagem com "Eco Urbano" curvado em cima -->
+            <div class="flex flex-col items-center">
+                <!-- Ajustámos a largura e a curva do SVG para alinhar certinho em cima da imagem -->
+                <svg class="w-36 h-8 overflow-visible mb-1" viewBox="0 0 300 100">
+                    <path id="curvaTexto" d="M 20,70 Q 150,20 280,70" fill="transparent"/>
+                    <text class="fill-white font-extrabold text-3xl tracking-wider">
+                        <textPath href="#curvaTexto" startOffset="50%" text-anchor="middle">Eco Urbano</textPath>
+                    </text>
+                </svg>
+
+                <!-- Imagem limpa sem fundo -->
+                <div class="p-1">
+                    <img src="Imagens/Imagem1.png" alt="Ícone Eco Urbano" class="w-16 h-16 md:w-20 md:h-20 object-contain">
+                </div>
+            </div>
+
+            <!-- Slogan alinhado ao centro da altura da imagem -->
+            <div class="text-left self-center">
+                <p class="text-emerald-200 text-xs md:text-sm font-medium leading-snug">
+                    Descarte consciente,<br>
+                    <span class="text-white font-bold">Cidade sustentável</span>
+                </p>
+            </div>
+
+        </div>
+
+        <!-- LADO DIREITO: Título Principal da Plataforma -->
+        <div class="text-center lg:text-right max-w-2xl">
+            <h1 class="text-xl md:text-3xl font-extrabold leading-tight text-white">
+                Ecoponto Urbano: <span class="text-emerald-300 font-semibold">Plataforma de mapeamento para descarte sustentável</span>
+            </h1>
+        </div>
+
+    </div>
 </header>
 </body>
 </html>
