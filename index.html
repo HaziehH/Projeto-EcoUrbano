@@ -3,52 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🌱Ecoponto Urbano</title>
     <link rel="stylesheet" href="src/css/outpost.css">
+    <title>Ecoponto Urbano</title>
+    <style>
+        /* Cantos verdes abertos (superior esquerdo e inferior direito) */
+        .bloco-cantos-verdes {
+            position: relative;
+        }
+        .bloco-cantos-verdes::before,
+        .bloco-cantos-verdes::after {
+            content: "";
+            position: absolute;
+            width: 28px;
+            height: 28px;
+            pointer-events: none;
+        }
+        .bloco-cantos-verdes::before {
+            top: 0;
+            left: 0;
+            border-top: 3px solid #047857;
+            border-left: 3px solid #047857;
+            border-top-left-radius: 10px;
+        }
+        .bloco-cantos-verdes::after {
+            bottom: 0;
+            right: 0;
+            border-bottom: 3px solid #047857;
+            border-right: 3px solid #047857;
+            border-bottom-right-radius: 10px;
+        }
+    </style>
 </head>
-<body class="bg-slate-50 px-4">
-    
-<header class="bg-emerald-900 text-white shadow-md py-6 px-6 md:px-10">
-    <nav aria-label="Menu Principal" Class="bg-emerald-800 text-white px-6 md:px-10 py-3 shadow-sm">
-        <ul class="flex flex-wrap gap-6 text-sm md:text-base font-medium">
-            <li><a href="index.html" class="hover:text-emerald-300 underline">Início / Mapa</a></li>
-            <li><a href="index.html" class="hover:text-emerald-300">Guia de triagem</a></li>
-            <li><a href="contato.html" class="hover:text-emerald-300">Sugestões de contatos</a></li>
-        </ul>
-    </nav>
-    <div class="w-full flex flex-col lg:flex-row items-center justify-between gap-8">
+<body class="bg-slate-50 px-4 text-slate-800">
 
-        <div class="flex items-center gap-6 shrink-0">
-            
-            <div class="flex flex-col items-center">
-                <svg class="w-36 h-8 overflow-visible mb-1" viewBox="0 0 300 100">
-                    <path id="curvaTexto" d="M 20,70 Q 150,20 280,70" fill="transparent"/>
-                    <text class="fill-white font-extrabold text-3xl tracking-wider">
-                        <textPath href="#curvaTexto" startOffset="50%" text-anchor="middle">Eco Urbano</textPath>
-                    </text>
-                </svg>
-
-                <div class="p-1">
-                    <img src="Imagens/Imagem1.png" alt="Ícone Eco Urbano" class="w-16 h-16 md:w-20 md:h-20 object-contain">
+    <header class="bg-emerald-900 text-white shadow-md">
+        <nav aria-label="Menu Principal" class="bg-emerald-700 text-white px-6 md:px-10 py-3 border-b border-emerald-500/40">
+            <ul class="flex flex-wrap items-center justify-between gap-4 w-full text-sm md:text-base font-medium">
+                <div class="flex flex-wrap items-center gap-8">
+                    <li>
+                        <a href="index.html" class="text-emerald-200 font-bold underline underline-offset-4">
+                            Início / Mapa
+                        </a>
+                    </li>
+                    <li>
+                        <a href="triagem.html" class="hover:text-emerald-200 transition">
+                            Guia de triagem
+                        </a>
+                    </li>
                 </div>
+
+                <li class="text-emerald-100 text-xs md:text-sm">
+                    ✉ contato@ecopontourbano.org
+                </li>
+            </ul>
+        </nav>
+
+        <div class="w-full flex flex-col lg:flex-row items-center justify-between gap-8 py-6 px-6 md:px-10">
+
+            <div class="flex items-center gap-6 shrink-0">
+
+                <div class="flex flex-col items-center">
+                    <svg class="w-36 h-8 overflow-visible mb-1" viewBox="0 0 300 100">
+                        <path id="curvaTexto" d="M 20,70 Q 150,20 280,70" fill="transparent"/>
+                        <text class="fill-white font-extrabold text-3xl tracking-wider">
+                            <textPath href="#curvaTexto" startOffset="50%" text-anchor="middle">Eco Urbano</textPath>
+                        </text>
+                    </svg>
+
+                    <div class="p-1">
+                        <img src="Imagens/Imagem1.png" alt="Ícone Eco Urbano" class="w-16 h-16 md:w-20 md:h-20 object-contain">
+                    </div>
+                </div>
+
+                <div class="text-left self-center">
+                    <p class="text-emerald-200 text-xs md:text-sm font-medium leading-snug">
+                        Descarte consciente,<br>
+                        <span class="text-white font-bold">Cidade sustentável</span>
+                    </p>
+                </div>
+
             </div>
 
-            <div class="text-left self-center">
-                <p class="text-emerald-200 text-xs md:text-sm font-medium leading-snug">
-                    Descarte consciente,<br>
-                    <span class="text-white font-bold">Cidade sustentável</span>
+            <div class="text-center lg:text-right max-w-2xl">
+                <h1 class="text-xl md:text-3xl font-extrabold leading-tight text-white">
+                    Ecoponto Urbano: <span class="text-emerald-300 font-semibold">Plataforma de mapeamento para descarte sustentável</span>
+                </h1>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto py-8 space-y-10">
+        <section aria-labelledby="titulo-mapa" class="bloco-cantos-verdes px-6 py-6 md:px-8 md:py-7 space-y-4">
+            <h2 id="titulo-mapa" class="text-2xl font-extrabold text-emerald-900">
+                Mapa de Pontos de Coleta e Descarte
+            </h2>
+            <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                Localize ecopontos, áreas de coleta seletiva e pontos de recebimento de recicláveis e lixo eletrônico alinhados ao ODS 12.
+            </p>
+        </section>
+
+        <section aria-label="Destaques da plataforma" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <article class="bloco-cantos-verdes px-6 py-6 space-y-3">
+                <h3 class="text-xl font-bold text-emerald-900">Separação Antes do Descarte</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Consulte o <a href="triagem.html" class="text-emerald-700 font-semibold underline hover:text-emerald-900">Guia de triagem</a> para saber como higienizar, agrupar e encaminhar cada tipo de resíduo com segurança.
                 </p>
-            </div>
+            </article>
 
-        </div>
+            <article class="bloco-cantos-verdes px-6 py-6 space-y-3">
+                <h3 class="text-xl font-bold text-emerald-900">Consumo e Produção Responsáveis</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Facilitar o acesso a pontos de descarte adequados reduz o descarte irregular em vias públicas e apoia cadeias de reciclagem locais.
+                </p>
+            </article>
+        </section>
+    </main>
 
-        <div class="text-center lg:text-right max-w-2xl">
-            <h1 class="text-xl md:text-3xl font-extrabold leading-tight text-white">
-                Ecoponto Urbano: <span class="text-emerald-300 font-semibold">Plataforma de mapeamento para descarte sustentável</span>
-            </h1>
-        </div>
+    <footer class="max-w-7xl mx-auto mt-10 py-6 border-t border-emerald-800/20 text-sm text-slate-600 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-semibold text-emerald-900">Ecoponto Urbano — Consumo e Produção Responsáveis (ODS 12)</p>
+        <p>Projeto Sprint 2 • Descarte sustentável e coleta seletiva</p>
+    </footer>
 
-    </div>
-</header>
 </body>
 </html>
