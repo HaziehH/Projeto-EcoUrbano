@@ -33,28 +33,31 @@
         }
     </style>
 </head>
-<body class="bg-slate-50 px-4 text-slate-800">
+<body class="bg-slate-50 text-slate-800">
 
-    <header class="bg-emerald-900 text-white shadow-md">
-        <nav aria-label="Menu Principal" class="bg-emerald-700 text-white px-6 md:px-10 py-3 border-b border-emerald-500/40">
-            <ul class="flex flex-wrap items-center justify-between gap-4 w-full text-sm md:text-base font-medium">
-                <div class="flex flex-wrap items-center gap-8">
-                    <li>
-                        <a href="index.html" class="text-emerald-200 font-bold underline underline-offset-4">
-                            Início / Mapa
-                        </a>
-                    </li>
-                    <li>
-                        <a href="triagem.html" class="hover:text-emerald-200 transition">
-                            Guia de triagem
-                        </a>
-                    </li>
-                </div>
-
-                <li class="text-emerald-100 text-xs md:text-sm">
-                    ✉ contato@ecopontourbano.org
+    <header class="bg-emerald-900 text-white shadow-md w-full">
+        <nav aria-label="Menu Principal" class="bg-teal-700 text-white px-6 md:px-10 py-3 border-b border-teal-500/40 flex flex-wrap items-center justify-between gap-4 w-full text-sm md:text-base font-medium">
+            <ul class="flex flex-wrap items-center gap-8">
+                <li>
+                    <a href="index.html" class="text-white font-bold underline underline-offset-4">
+                        Início / Mapa
+                    </a>
+                </li>
+                <li>
+                    <a href="triagem.html" class="text-teal-50 hover:text-emerald-200 transition">
+                        Guia de triagem
+                    </a>
+                </li>
+                <li>
+                    <a href="contato.html" class="text-teal-50 hover:text-emerald-200 transition">
+                        Contato
+                    </a>
                 </li>
             </ul>
+
+            <a href="contato.html" class="text-teal-50 hover:text-emerald-200 transition text-xs md:text-sm font-medium">
+                ✉ contato@ecopontourbano.org
+            </a>
         </nav>
 
         <div class="w-full flex flex-col lg:flex-row items-center justify-between gap-8 py-6 px-6 md:px-10">
@@ -92,39 +95,36 @@
         </div>
     </header>
 
-    <main class="max-w-7xl mx-auto py-8 space-y-10">
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10">
         <section aria-labelledby="titulo-mapa" class="bloco-cantos-verdes px-6 py-6 md:px-8 md:py-7 space-y-4">
             <h2 id="titulo-mapa" class="text-2xl font-extrabold text-emerald-900">
                 Mapa de Pontos de Coleta e Descarte
             </h2>
             <p class="text-slate-600 text-sm md:text-base leading-relaxed">
-                Localize ecopontos, áreas de coleta seletiva e pontos de recebimento de recicláveis e lixo eletrônico alinhados ao ODS 12.
+                Localize ecopontos, áreas de coleta seletiva e pontos de recebimento de recicláveis e lixo eletrônico alinhados ao ODS 12, com informações de endereço, horário de funcionamento e resíduos aceitos.
             </p>
+            <div id="mapa-ecopontos" class="rounded-lg border border-emerald-800/20 bg-emerald-50/60 overflow-hidden">
+                <img src="Imagens/Imagem2.jpeg" alt="Prévia do mapa de pontos de coleta e descarte em Chapecó" class="w-full h-auto object-cover">
+            </div>
         </section>
 
         <section aria-label="Destaques da plataforma" class="grid grid-cols-1 md:grid-cols-2 gap-8">
             <article class="bloco-cantos-verdes px-6 py-6 space-y-3">
                 <h3 class="text-xl font-bold text-emerald-900">Separação Antes do Descarte</h3>
                 <p class="text-slate-600 text-sm leading-relaxed">
-                    Consulte o <a href="triagem.html" class="text-emerald-700 font-semibold underline hover:text-emerald-900">Guia de triagem</a> para saber como higienizar, agrupar e encaminhar cada tipo de resíduo com segurança.
+                    Consulte o <a href="triagem.html" class="text-emerald-700 font-semibold underline hover:text-emerald-900">Guia de triagem</a> para saber como higienizar, agrupar e encaminhar recicláveis secos, lixo eletrônico e itens cortantes com segurança.
                 </p>
             </article>
 
-            <article class="bloco-cantos-verdes px-6 py-6 space-y-3">
-                <h3 class="text-xl font-bold text-emerald-900">Consumo e Produção Responsáveis</h3>
+            <article id="contato-sugestoes" class="bloco-cantos-verdes px-6 py-6 space-y-3">
+                <h3 class="text-xl font-bold text-emerald-900">Sugestão de Pontos e Contato</h3>
                 <p class="text-slate-600 text-sm leading-relaxed">
-                    Facilitar o acesso a pontos de descarte adequados reduz o descarte irregular em vias públicas e apoia cadeias de reciclagem locais.
+                    Encontrou um novo ponto de coleta, notou alguma informação desatualizada ou quer tirar dúvidas? Acesse a página de <a href="contato.html" class="text-emerald-700 font-semibold underline hover:text-emerald-900">Contato</a> e envie sua mensagem.
                 </p>
             </article>
         </section>
     </main>
 
-    <footer class="max-w-7xl mx-auto mt-10 py-6 border-t border-emerald-800/20 text-sm text-slate-600 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <footer class="max-w-7xl mx-auto px-4 mt-10 py-6 border-t border-emerald-800/20 text-sm text-slate-600 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p class="font-semibold text-emerald-900">Ecoponto Urbano — Consumo e Produção Responsáveis (ODS 12)</p>
-        <p>Projeto Sprint 2 • Descarte sustentável e coleta seletiva</p>
-    </footer>
-
-</body>
-</html>
-
-Professor dê like
+        <p>Descarte sustentável e coleta
