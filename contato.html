@@ -6,30 +6,30 @@
     <link rel="stylesheet" href="src/css/outpost.css">
     <title>Contato — Ecoponto Urbano</title>
     <style>
-        .bloco-cantos-brancos {
+        .bloco-cantos-verdes {
             position: relative;
         }
-        .bloco-cantos-brancos::before,
-        .bloco-cantos-brancos::after {
+        .bloco-cantos-verdes::before,
+        .bloco-cantos-verdes::after {
             content: "";
             position: absolute;
-            width: 18px;
-            height: 18px;
+            width: 28px;
+            height: 28px;
             pointer-events: none;
         }
-        .bloco-cantos-brancos::before {
-            top: 12px;
-            left: 14px;
-            border-top: 2px solid rgba(255, 255, 255, 0.75);
-            border-left: 2px solid rgba(255, 255, 255, 0.75);
-            border-top-left-radius: 6px;
+        .bloco-cantos-verdes::before {
+            top: 0;
+            left: 0;
+            border-top: 3px solid #047857;
+            border-left: 3px solid #047857;
+            border-top-left-radius: 10px;
         }
-        .bloco-cantos-brancos::after {
-            bottom: 12px;
-            right: 14px;
-            border-bottom: 2px solid rgba(255, 255, 255, 0.75);
-            border-right: 2px solid rgba(255, 255, 255, 0.75);
-            border-bottom-right-radius: 6px;
+        .bloco-cantos-verdes::after {
+            bottom: 0;
+            right: 0;
+            border-bottom: 3px solid #047857;
+            border-right: 3px solid #047857;
+            border-bottom-right-radius: 10px;
         }
     </style>
 </head>
@@ -55,7 +55,7 @@
                 </li>
             </ul>
 
-            <a href="mailto:contato@ecopontourbano.org" class="text-teal-50 hover:text-emerald-200 transition text-xs md:text-sm font-medium">
+            <a href="contato.html" class="text-teal-50 hover:text-emerald-200 transition text-xs md:text-sm font-medium">
                 ✉ contato@ecopontourbano.org
             </a>
         </nav>
@@ -101,7 +101,7 @@
                 Fale com o Ecoponto Urbano
             </h2>
             <p class="text-slate-600 text-sm md:text-base leading-relaxed">
-                Envie sugestões de novos pontos de coleta, correções de horários ou endereços exibidos no mapa e dúvidas sobre descarte sustentável e triagem de resíduos (ODS 12)[cite: 8, 11, 14].
+                Envie sugestões de novos pontos de coleta, correções de horários ou endereços exibidos no mapa e dúvidas sobre descarte sustentável e triagem de resíduos (ODS 12).
             </p>
         </section>
 
@@ -168,7 +168,7 @@
         <p>Descarte sustentável e coleta seletiva</p>
     </footer>
 
-<script>
+    <script>
         const formContato = document.getElementById("form-contato");
         const feedbackForm = document.getElementById("feedback-form");
 
@@ -178,3 +178,6 @@
             formContato.reset();
         });
     </script>
+
+</body>
+</html>
