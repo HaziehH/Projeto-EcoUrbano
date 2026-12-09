@@ -17,14 +17,14 @@ O **Ecoponto Urbano** tem como objetivo facilitar a localização de pontos de c
 
 - **HTML5**: Estruturação semântica das páginas (`index.html`, `triagem.html` e `contato.html`).
 - **Tailwind CSS (`src/css/outpost.css`)**: Estilização utilitária, espaçamentos, responsividade e cores.
-- **CSS / JavaScript**: Estilos customizados (como os blocos com cantos verdes `.bloco-cantos-verdes`) e validação/feedback básico no formulário de contato.
+- **CSS / JavaScript**: Estilos customizados (incluindo os blocos com cantos verdes `.bloco-cantos-verdes`, bordas brancas na área do cabeçalho e validação/feedback básico no formulário de contato).
 - **Git e GitHub**: Versionamento e hospedagem do código.
 
 ## Paleta de Cores
 
 - **Verde Escuro e Azul-Petróleo/Esverdeado (`bg-emerald-900` / `bg-teal-700`)**: Usados no cabeçalho, na barra de navegação superior e na identidade visual para transmitir responsabilidade ambiental.
 - **Verde Claro / Esmeralda (`text-emerald-200` / `text-emerald-300`)**: Aplicado em destaques, slogans e links ativos para bom contraste.
-- **Branco, Off-White e Ardósia (`bg-slate-50`, `text-white`, `text-slate-800`)**: Usados no fundo, textos e ícones para manter a leitura limpa e organizada.
+- **Branco, Off-White e Ardósia (`bg-slate-50`, `text-white`, `text-slate-800`)**: Usados no fundo, textos, bordas do cabeçalho e ícones para manter a leitura limpa e organizada.
 
 ---
 
